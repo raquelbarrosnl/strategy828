@@ -15,3 +15,20 @@
 @media(max-width:850px){.hero-grid,.product-grid,.offer-grid{grid-template-columns:1fr}.hero{min-height:auto}.hero-grid{padding:55px 0 35px}.hero-art{min-height:300px}.hero-woman{height:300px;max-width:420px}.hero-sun{width:260px;height:260px}.product-grid{gap:25px}.product-mockups{min-height:330px}.pain-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 2px 12px;scrollbar-width:none}.pain-track::-webkit-scrollbar{display:none}.pain-card{flex:0 0 78%;scroll-snap-align:center}.carousel-arrow.prev{left:-12px}.carousel-arrow.next{right:-12px}.benefit-grid{grid-template-columns:repeat(2,1fr)}.benefit:nth-child(2){border-right:0}.benefit:nth-child(-n+2){border-bottom:1px solid var(--line);padding-bottom:22px}.benefit:nth-child(n+3){padding-top:22px}.faq-grid{grid-template-columns:1fr;gap:15px}.faq-title{margin:0}.sticky-cta{display:block}}
 @media(max-width:560px){.wrap{width:min(100% - 30px,480px)}.topline{font-size:.58rem;letter-spacing:.1em}.hero h1{font-size:2.9rem}.hero-lead{font-size:.98rem}.hero-actions{display:grid}.hero-actions .btn{width:100%}.hero-art{min-height:255px}.hero-woman{height:250px;width:90%}.hero-caption{right:0;bottom:8px;font-size:.85rem}.pain{padding:42px 0}.pain-card{flex-basis:86%}.pain-photo{height:170px}.product{padding:55px 0}.product-mockups{gap:10px;min-height:270px}.tablet{width:185px;height:265px;border-width:7px}.cover-title{font-size:1.35rem}.diary{width:145px;height:225px;padding-left:23px}.diary-title{font-size:1.35rem}.bonus-sticker{width:82px;height:82px;right:-10px;top:-12px}.bonus-sticker strong{font-size:.92rem}.bonus-sticker span{font-size:.5rem}.connection,.voices,.benefits,.offer,.faq{padding:52px 0}.connection-grid,.voices-grid{grid-template-columns:1fr}.voice-card{min-height:145px}.benefit-grid{gap:8px}.benefit{padding:8px 9px}.benefit h3{font-size:.96rem}.benefit p{font-size:.78rem}.offer-box{padding:23px 18px}.offer-message{font-size:2.2rem}.faq-item summary{font-size:.9rem;padding:13px 14px}.faq-answer{font-size:.84rem;padding:0 14px 14px}.section-pad{padding:50px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+
+/* Imagens reais fornecidas para a página */
+.hero-art{min-height:390px}
+.hero-photo{position:relative;z-index:1;display:block;width:min(100%,480px);height:380px;object-fit:cover;object-position:center 35%;border-radius:48% 48% 10px 10px;box-shadow:0 22px 50px #5c27332a}
+.hero-woman,.hero-sun{display:none}
+.pain-photo:before,.pain-photo:after{display:none}
+.pain-photo.scene-1{background:url("assets/scene-1.webp") center 42%/cover no-repeat}
+.pain-photo.scene-2{background:url("assets/scene-2.webp") center 45%/cover no-repeat}
+.pain-photo.scene-3{background:url("assets/scene-3.webp") center 48%/cover no-repeat}
+.voice-card{justify-content:flex-start;gap:14px}
+.voice-person{display:flex;align-items:center;gap:10px}
+.voice-person img{width:54px;height:54px;flex:0 0 54px;border-radius:50%;object-fit:cover;border:2px solid #d5b17b;box-shadow:0 2px 8px #4c10231c}
+.voice-person span{font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#846b60}
+.voice-card blockquote{font-size:1.05rem}
+@media(max-width:850px){.hero-photo{height:300px;max-width:420px}}
+@media(max-width:560px){.hero-photo{height:250px;width:90%}}
