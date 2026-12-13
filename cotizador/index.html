@@ -23,6 +23,9 @@
 .calc-visual{background:var(--navy);color:white;border-radius:15px;padding:clamp(22px,4vw,38px);box-shadow:0 10px 32px #0b162618}.calc-visual .label{color:#67f5b6}.calc-visual h3{font-size:clamp(20px,3vw,26px);color:#fff}.calc-total{font-size:clamp(42px,7vw,66px);line-height:1;font-weight:850;letter-spacing:-.04em;margin:25px 0 20px;color:#67f5b6}.calc-total small{display:block;font-size:14px;font-weight:700;letter-spacing:0;margin-top:8px;color:#d2e4f0}.calc-bar{display:flex;height:20px;overflow:hidden;border-radius:6px;background:#fff}.calc-bar span:nth-child(1){width:60%;background:#809cb2}.calc-bar span:nth-child(2){width:5%;background:#ffbd73}.calc-bar span:nth-child(3){width:35%;background:#00cf83}.calc-legend{margin-top:14px}.calc-legend>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #ffffff26;font-size:14px;color:#dce9f3}.calc-legend>div span{display:flex;align-items:center;gap:8px}.calc-legend strong{font-size:20px;font-weight:850;color:#fff;white-space:nowrap}.dot{display:inline-block;height:11px;width:11px;border-radius:3px;flex:none}.dot.cost{background:#809cb2}.dot.fees{background:#ffbd73}.dot.profit{background:#00cf83}.calc-visual figcaption{margin:18px 0 0;font-size:13px;color:#bbd0df;text-align:left}
 
 .illustrative-note{display:inline-block;margin:0 auto 24px;padding:7px 14px;background:var(--surface);border:1px solid var(--line);border-radius:7px;font-size:13px;color:var(--muted);font-weight:650}.profile-cards .profile-card{display:flex;flex-direction:column;gap:0;padding:24px;border-top:3px solid #0ab87c;box-shadow:0 6px 24px #0b162609}.profile-head{display:flex;gap:14px;align-items:center;margin-bottom:22px;min-width:0}.profile-head>div:last-child{min-width:0}.profile-head .label{font-size:12px;letter-spacing:.07em;line-height:1.35;margin:0 0 4px;display:block}.profile-caption{font-size:13px;color:var(--muted);font-weight:650;display:block}.profile-photo{width:84px;height:84px;border-radius:50%;flex:0 0 84px;border:3px solid #e2f7ec;background-repeat:no-repeat;background-size:600% auto;background-color:var(--surface)}.profile-electricista{background-image:url('assets/profesionales.webp');background-position:4% 2%}.profile-pintora{background-image:url('assets/funciones.webp');background-position:93% 55%}.profile-tecnico{background-image:url('assets/profesionales.webp');background-position:87% 3%}.profile-card h3{margin:0 0 10px}.profile-card p{margin-bottom:20px}.profile-benefit{display:flex;gap:8px;align-items:flex-start;margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:14px;font-weight:750;color:var(--green-dark)}.profile-benefit span{flex:none}.profile-cards{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:900px){.profile-cards{grid-template-columns:1fr}.profile-cards .profile-card{padding:21px}.profile-head{margin-bottom:15px}}
+
+[hidden]{display:none!important}.privacy-controls{margin-top:14px}.privacy-controls summary{cursor:pointer;color:#fff;text-decoration:underline;display:inline-block;font-weight:650}.privacy-controls p{max-width:720px;margin:10px auto;color:#d7e2eb;text-align:left;line-height:1.6}.privacy-controls a{color:#fff}.privacy-link{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:0}.privacy-link:focus-visible,.cookie-choice:focus-visible{outline:3px solid #00784f;outline-offset:3px}.cookie-notice{position:fixed;z-index:20;bottom:20px;left:20px;width:min(390px,calc(100% - 40px));padding:17px 18px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 35px #0b162640;color:var(--ink);font-size:13px;line-height:1.45}.cookie-notice h2{font-size:17px;line-height:1.25;margin:0 0 7px}.cookie-notice p{margin:0 0 10px;color:var(--muted)}.cookie-actions{display:flex;gap:8px}.cookie-choice{flex:1;min-height:44px;border:1px solid #00784f;border-radius:7px;background:#fff;color:#00583d;font:inherit;font-weight:750;cursor:pointer;padding:9px 7px}.cookie-choice.accept{background:#00784f;color:#fff}.cookie-notice .privacy-link{display:inline-block;margin-top:10px;color:#00583d}
+@media(max-width:800px){.cookie-notice{bottom:calc(77px + env(safe-area-inset-bottom));left:12px;width:calc(100% - 24px);max-width:425px;padding:13px 14px}.cookie-notice h2{font-size:16px}}
 </style>
 </head>
 <body>
@@ -79,11 +82,71 @@
 <details><summary>¿Cuánto cuesta y qué garantía tiene?</summary><p>El precio de referencia es US$ 14.90 (dólares estadounidenses). Kiwify indica el total, la moneda, los impuestos, los métodos de pago y las condiciones de reembolso aplicables a tu país. Revísalos antes de pagar.</p></details>
 </div><p style="margin:30px 0 0"><a class="button" href="https://pay.kiwify.com/HhN7AxI" data-checkout>QUIERO MI COTIZADOR →</a></p></div></section>
 </main>
-<footer><div class="wrap">Cotizador Pro 360° · Strategy828 <span aria-hidden="true">|</span> Producto digital en español<br><a href="../privacidade.html">Política de privacidad</a> · <a href="https://pay.kiwify.com/HhN7AxI">Compra en Kiwify</a></div></footer>
+<footer><div class="wrap">Cotizador Pro 360° · Strategy828 <span aria-hidden="true">|</span> Producto digital en español<br><button class="privacy-link" type="button" id="cookie-settings">Preferencias de cookies</button> · <a href="https://pay.kiwify.com/HhN7AxI">Compra en Kiwify</a>
+<details class="privacy-controls" id="privacidad-cotizador"><summary>Privacidad y cookies del Cotizador</summary>
+<p>Esta página de venta utiliza, solo con tu autorización, el píxel de Meta para medir las visitas y el rendimiento de nuestros anuncios. Al activarlo, Meta puede recibir información técnica, como dirección IP, navegador, página visitada, referencia e identificadores de cookies. No enviamos los datos de tus cotizaciones desde esta página ni solicitamos datos personales en formularios.</p>
+<p>Puedes aceptar o rechazar esta medición y modificar tu elección en «Preferencias de cookies». Guardamos la elección en tu navegador durante un máximo de 180 días. El rechazo no impide consultar la oferta ni realizar la compra. No podemos retirar los datos ya enviados a Meta al cambiar tu elección.</p>
+<p>Consulta la <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">política de privacidad de Meta</a> para conocer cómo procesa estos datos y tus opciones. El checkout de Kiwify funciona en un sitio externo y tiene su propio tratamiento de datos y preferencias de privacidad. Para cuestiones generales de privacidad, consulta la <a href="../privacidade.html">política general de Strategy828</a>.</p>
+</details></div></footer>
 <div class="mobile-cta"><div class="mobile-price">US$ 14.90<small>Ver total en Kiwify</small></div><a class="button" href="https://pay.kiwify.com/HhN7AxI" data-checkout>COMPRAR AHORA →</a></div>
+<aside class="cookie-notice" id="cookie-notice" aria-labelledby="cookie-title" hidden>
+<h2 id="cookie-title">Cookies de medición publicitaria</h2>
+<p>Con tu permiso, usamos Meta Pixel para medir visitas y anuncios. Puedes rechazarlo sin afectar tu compra.</p>
+<div class="cookie-actions"><button type="button" class="cookie-choice" id="cookie-reject">Rechazar</button><button type="button" class="cookie-choice accept" id="cookie-accept">Aceptar</button></div>
+<a class="privacy-link" id="cookie-privacy" href="#privacidad-cotizador">Más información</a>
+</aside>
 <script>
 // Preserve attribution parameters for checkout without collecting visitor data.
 (function(){var p=new URLSearchParams(location.search);var keys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck'];document.querySelectorAll('[data-checkout]').forEach(function(a){var u=new URL(a.href);keys.forEach(function(k){if(p.has(k))u.searchParams.set(k,p.get(k))});a.href=u.href})})();
+</script>
+<script>
+(function(){
+  'use strict';
+  const pixelId = '1716927073222103';
+  const consentKey = 'strategy828-cotizador-meta-consent-v1';
+  const maxAge = 180 * 24 * 60 * 60 * 1000;
+  const notice = document.getElementById('cookie-notice');
+  const accept = document.getElementById('cookie-accept');
+  const reject = document.getElementById('cookie-reject');
+  const settings = document.getElementById('cookie-settings');
+  let activated = false;
+  let choice = '';
+  try {
+    const saved = JSON.parse(localStorage.getItem(consentKey) || 'null');
+    if(saved && ['accepted','rejected'].includes(saved.choice) && Date.now() >= saved.at && Date.now() - saved.at < maxAge) choice = saved.choice;
+  } catch(e) {}
+  function startPixel(){
+    if(activated || choice !== 'accepted') return;
+    activated = true;
+    !function(f,b,e,v,n,t,s){
+      if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=true;n.version='2.0';n.queue=[];
+      t=b.createElement(e);t.async=true;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);
+    }(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    window.fbq('consent','grant');
+    window.fbq('set','autoConfig',false,pixelId);
+    window.fbq('init',pixelId);
+    window.fbq('trackSingle',pixelId,'PageView');
+    window.fbq('trackSingle',pixelId,'ViewContent');
+  }
+  function saveChoice(value){
+    choice = value;
+    try { localStorage.setItem(consentKey,JSON.stringify({choice:value,at:Date.now()})); } catch(e) {}
+    notice.hidden = true;
+    if(value === 'accepted') startPixel();
+    else if(activated && typeof window.fbq === 'function'){
+      window.fbq('consent','revoke');
+      // Reload without activating Meta Pixel again, scoped to this page.
+      try { if(JSON.parse(localStorage.getItem(consentKey)||'null')?.choice==='rejected') location.reload(); } catch(e) {}
+    }
+  }
+  accept.addEventListener('click',()=>saveChoice('accepted'));
+  reject.addEventListener('click',()=>saveChoice('rejected'));
+  settings.addEventListener('click',()=>{notice.hidden=false;reject.focus();});
+  document.getElementById('cookie-privacy').addEventListener('click',()=>{document.getElementById('privacidad-cotizador').open=true;});
+  if(choice === 'accepted') startPixel();
+  else if(!choice) notice.hidden = false;
+})();
 </script>
 </body>
 </html>
