@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Cotizador Pro 360°</title>
+<rect width="64" height="64" rx="14" fill="#0b1626"/>
+<rect x="13" y="8" width="38" height="48" rx="8" fill="none" stroke="#00cf83" stroke-width="4"/>
+<rect x="20" y="15" width="24" height="10" rx="2" fill="#00cf83"/>
+<g fill="#fff"><rect x="20" y="31" width="7" height="7" rx="1.5"/><rect x="29" y="31" width="7" height="7" rx="1.5"/><rect x="38" y="31" width="6" height="7" rx="1.5"/><rect x="20" y="41" width="7" height="7" rx="1.5"/><rect x="29" y="41" width="7" height="7" rx="1.5"/></g>
+<rect x="38" y="41" width="6" height="7" rx="1.5" fill="#00cf83"/>
+</svg>
