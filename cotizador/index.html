@@ -26,6 +26,12 @@
 
 [hidden]{display:none!important}.privacy-controls{margin-top:14px}.privacy-controls summary{cursor:pointer;color:#fff;text-decoration:underline;display:inline-block;font-weight:650}.privacy-controls p{max-width:720px;margin:10px auto;color:#d7e2eb;text-align:left;line-height:1.6}.privacy-controls a{color:#fff}.privacy-link{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:0}.privacy-link:focus-visible,.cookie-choice:focus-visible{outline:3px solid #00784f;outline-offset:3px}.cookie-notice{position:fixed;z-index:20;bottom:20px;left:20px;width:min(390px,calc(100% - 40px));padding:17px 18px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 35px #0b162640;color:var(--ink);font-size:13px;line-height:1.45}.cookie-notice h2{font-size:17px;line-height:1.25;margin:0 0 7px}.cookie-notice p{margin:0 0 10px;color:var(--muted)}.cookie-actions{display:flex;gap:8px}.cookie-choice{flex:1;min-height:44px;border:1px solid #00784f;border-radius:7px;background:#fff;color:#00583d;font:inherit;font-weight:750;cursor:pointer;padding:9px 7px}.cookie-choice.accept{background:#00784f;color:#fff}.cookie-notice .privacy-link{display:inline-block;margin-top:10px;color:#00583d}
 @media(max-width:800px){.cookie-notice{bottom:calc(77px + env(safe-area-inset-bottom));left:12px;width:calc(100% - 24px);max-width:425px;padding:13px 14px}.cookie-notice h2{font-size:16px}}
+
+.hero-banner-art{position:relative}
+.hero-banner-price{position:absolute;right:4%;bottom:4%;display:grid;gap:3px;min-width:32%;padding:clamp(9px,1.3vw,15px) clamp(13px,1.8vw,22px);background:#67f5b6;color:#08241a;border:1px solid #a1ffd4;border-radius:12px;box-shadow:0 10px 24px #0005;text-align:center;line-height:1.12}
+.hero-banner-price span{font-size:clamp(10px,1.4vw,14px);font-weight:750}
+.hero-banner-price strong{font-size:clamp(20px,3vw,38px);font-weight:900;letter-spacing:-.04em;white-space:nowrap}
+@media(max-width:800px){.hero .hero-banner{width:min(100%,460px)}}
 </style>
 </head>
 <body>
@@ -40,7 +46,17 @@
 <p class="small">Pago único · Los impuestos de tu país pueden cambiar el total que verás en Kiwify.</p>
 <a class="button" href="https://pay.kiwify.com/HhN7AxI" data-checkout>VER PRECIO FINAL Y COMPRAR <span aria-hidden="true">→</span></a>
 <p class="small">Descarga digital en español, con manual incluido.</p>
-</div><figure><img src="assets/cotizador.webp" width="1254" height="1254" alt="Cotizador Pro 360°, herramienta para profesionales de servicios" fetchpriority="high"><figcaption>Imagen promocional ilustrativa.</figcaption></figure>
+</div>
+<figure class="hero-banner">
+  <div class="hero-banner-art">
+    <img src="assets/cotizador.webp" width="1254" height="1254" alt="Cotizador Pro 360°, herramienta para profesionales de servicios" fetchpriority="high">
+    <div class="hero-banner-price" aria-hidden="true">
+      <span>Pago único</span>
+      <strong>US$ 14.90</strong>
+    </div>
+  </div>
+  <figcaption>Imagen promocional ilustrativa.</figcaption>
+</figure>
 </div></section>
 <div class="strip"><div class="wrap"><span>✓ Manual de usuario</span><span>✓ Sin crear una cuenta en la herramienta</span><span>✓ 13 monedas disponibles</span><span>✓ Cálculos e historial local</span></div></div>
 <section class="section"><div class="wrap split"><figure><img src="assets/antes-despues.webp" alt="Antes: precios improvisados. Ahora: costos, margen y precio." width="1672" height="941" loading="lazy"></figure><div><span class="label">El problema no es tu trabajo. Es el precio.</span><h2>Un servicio bien hecho también tiene que estar bien cotizado.</h2><p class="intro">Si olvidas un traslado, calculas mal tus horas o aceptas un descuento sin saber cuánto ganas, puedes terminar trabajando sin cubrir tus gastos.</p><p>Con Cotizador Pro 360° reúnes los costos del servicio en un solo lugar y evalúas el precio antes de comprometerte con tu cliente.</p></div></div></section>
